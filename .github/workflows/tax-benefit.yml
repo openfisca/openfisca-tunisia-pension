@@ -86,7 +86,7 @@ jobs:
   #     working-directory: legislation-parameters-explorer/packages/viewer
 
   # deploy_simulator:
-  #   uses: tax-benefit/actions/.github/workflows/deploy.yml@v2.1.0
+  #   uses: tax-benefit/actions/.github/workflows/deploy.yml@v2.2.0
   #   with:
   #     python_package: "openfisca_tunisia_pension"
   #   secrets:
